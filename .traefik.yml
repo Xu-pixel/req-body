@@ -1,0 +1,12 @@
+displayName: Request Body Plugin
+type: middleware
+iconPath: .assets/icon.png
+
+import: github.com/Xu-pixel/req-body
+
+summary: '[Request Body] Rewrite Request Body'
+
+testData:
+  Request Body:
+    OldKey: old
+    NewKey: new
